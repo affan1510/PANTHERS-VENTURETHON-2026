@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#153c31">
+<title>Resham AI | Heritage textiles</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="top"><div class="shell top-inner">
+ <a class="brand" href="./" aria-label="Resham AI home"><span class="mark" aria-hidden="true">✳</span><span>Resham <b>AI</b><small lang="ps">ریشم</small></span></a>
+ <nav aria-label="Workspace"><button id="buyerTab" aria-pressed="true">Buyer catalogue</button><button id="makerTab" aria-pressed="false">Maker workspace</button></nav>
+ <button id="reset" class="quiet">Reset demo</button>
+</div></header>
+<div class="shell strip"><span><i></i> Virtual Arena demo · fictional products and prices</span><span><span id="connection">Checking AI connection…</span> <button id="aiMode" class="textbtn" hidden>Use saved samples</button></span></div>
+<main class="shell">
+<section id="buyerView">
+ <div class="hero"><div class="hero-text"><div class="kicker">SWAT, PAKISTAN</div><h1>Local Heritage.<br>Global Luxury.</h1><p>Explore heritage textiles, ask the maker a question in English, and review an approved quote.</p><a class="btn" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a></div><div class="hero-image" role="img" aria-label="Illustrative embroidered clutch from the fictional catalogue"></div></div>
+ <section id="collection" class="collection"><div class="section-head"><div><h2>The collection</h2><p>Choose a sample product to begin a buyer enquiry.</p></div><span>4 categories</span></div><div id="products" class="products"></div></section>
+ <section id="productDesk" class="desk"></section>
+</section>
+<section id="makerView" hidden>
+ <div class="maker-hero"><div class="kicker" lang="ps">د اوبدونکي کاري ځای</div><h1>Maker workspace</h1><p>Review Pashto details, answer the buyer, and decide what price to quote.</p></div>
+ <div id="gate" class="panel gate" hidden><label for="accessCode">Arena AI access code</label><input id="accessCode" type="password" autocomplete="off"></div>
+ <div id="audioPanel" class="panel gate" hidden><p id="audioStatus" role="status">Pashto audio</p><audio id="audioPlayer" controls hidden></audio></div>
+ <div class="workgrid">
+  <section class="panel" id="listingPanel"><div class="section-head"><div><div class="kicker" lang="ps">د توکي معلومات</div><h2>Prepare the listing</h2></div><span id="makerProduct"></span></div>
+    <label for="makerPick">Product · <span lang="ps">توکی</span></label><select id="makerPick"></select>
+    <div class="photo-row"><img id="makerPhoto" alt="Illustrative catalogue product"><div><label for="photo">Upload photo</label><input id="photo" type="file" accept="image/jpeg,image/png,image/webp"><button id="samplePhoto" class="textbtn">Use sample photo</button></div></div>
+    <label for="notes">Maker’s notes in Pashto · <span lang="ps">د جوړوونکي معلومات</span></label><textarea id="notes" lang="ps" dir="auto" maxlength="3000" rows="3"></textarea>
+    <div class="actions"><button id="recordNotes" class="secondary">Record Pashto</button><button id="hearNotes" class="secondary">Hear notes</button><button id="draft" class="btn">Generate draft · مسوده</button></div>
+    <p class="muted" id="recordNotesStatus"></p><p class="feedback" id="draftStatus" role="status"></p>
+    <div id="review" class="review" hidden>
+      <div class="section-head"><h3>Review draft</h3><span id="draftSource"></span></div>
+      <label for="title">English title</label><input id="title" maxlength="160">
+      <label for="listing">English catalogue description</label><textarea id="listing" rows="3" maxlength="2500"></textarea>
+      <label for="pashtoReview">Pashto review</label><textarea id="pashtoReview" lang="ps" dir="auto" rows="2" maxlength="2000"></textarea>
+      <p id="guidance" class="guidance" dir="auto"></p>
+      <div class="actions"><button id="hearReview" class="secondary">Hear Pashto review</button><button id="hearGuidance" class="secondary">Hear guidance</button><button id="publish" class="btn">Approve listing</button></div>
+    </div>
+  </section>
+  <section class="panel" id="inboxPanel"><div class="kicker" lang="ps">د پېرودونکي پوښتنې</div><h2>Buyer enquiry</h2><p class="muted">Role switching simulates an enquiry on this device.</p><div id="inbox"></div></section>
+  <section class="panel calculator" id="calculator"><div class="section-head"><div><div class="kicker" lang="ps">د بیې حساب</div><h2>Local sale or export?</h2><p>Compare what is left per unit after the listed costs.</p></div><button id="resetCalc" class="secondary">Reset figures</button></div>
+   <div class="calc-layout"><div><div id="fields" class="fields"></div><label class="check"><input id="shipment" type="checkbox"> Delivery cost is for the whole shipment</label><p class="feedback" id="calcStatus" role="status"></p></div>
+   <div><dl id="results" class="results"></dl><div class="actions"><button id="lowerOffer" class="secondary">Try PKR 6,500</button><button id="approveQuote" class="btn">Approve buyer quote</button></div><p class="muted">Illustrative contribution excludes fixed overhead, taxes, duties, returns and extra quality control.</p></div></div>
+  </section>
+ </div>
+</section>
+<p id="globalStatus" class="global" role="status" hidden></p>
+</main>
+<footer><div class="shell footer-inner"><span>Resham AI · Local Heritage. Global Luxury.</span><details><summary>Demo scope and credits</summary><p>All products and orders are illustrative. Proposed inclusion support includes grants and partner-led Islamic financing. Sample imagery is credited in the project README.</p></details></div></footer>
+</body></html>
